@@ -1,0 +1,32 @@
+
+Logistic Regression
+Accuracy : 0.8596
+Precision: 0.3077
+Recall   : 0.1481
+F1 Score : 0.2000
+Confusion Matrix:
+[[192   9]
+ [ 23   4]]
+
+
+Decision Tree
+Accuracy : 0.7939
+Precision: 0.1875
+Recall   : 0.2222
+F1 Score : 0.2034
+Confusion Matrix:
+[[175  26]
+ [ 21   6]]
+
+
+Random Forest
+Accuracy : 0.8640
+Precision: 0.3333
+Recall   : 0.1481
+F1 Score : 0.2051
+Confusion Matrix:
+[[193   8]
+ [ 23   4]]
+
+
+Best Model: Random Forest

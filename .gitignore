@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Operating System
+.DS_Store
+
+# Trained Models
+models/
+
+# Optional Outputs
+outputs/predictions.csv
+
+Task #1.zip
+example report .pdf
